@@ -1,0 +1,244 @@
+class,specialization,stat,weight
+Mage,Arcane,Arcane Damage,0.9
+Mage,Arcane,Intellect,0.8
+Mage,Arcane,Spell Damage,1
+Mage,Arcane,Spell Power,1
+Mage,Fire,Crit Rating,0.5
+Mage,Fire,Fire Damage,0.9
+Mage,Fire,Haste Rating,0.6
+Mage,Fire,Hit Rating,0.6
+Mage,Fire,Intellect,0.65
+Mage,Fire,Spell Damage,1
+Mage,Fire,Spell Power,1
+Mage,Fire,Spirit,0.15
+Mage,Frost,Crit Rating,0.5
+Mage,Frost,Frost Damage,0.9
+Mage,Frost,Haste Rating,0.6
+Mage,Frost,Hit Rating,0.6
+Mage,Frost,Intellect,0.65
+Mage,Frost,Spell Damage,1
+Mage,Frost,Spell Power,1
+Mage,Frost,Spirit,0.15
+Priest,Holy,Crit Rating,0.3
+Priest,Holy,Haste Rating,0.4
+Priest,Holy,Healing Power,1
+Priest,Holy,Intellect,0.75
+Priest,Holy,Mana per 5 sec,2
+Priest,Holy,Spell Power,1
+Priest,Holy,Spirit,0.65
+Priest,Discipline,Crit Rating,0.3
+Priest,Discipline,Haste Rating,0.4
+Priest,Discipline,Healing Power,1
+Priest,Discipline,Intellect,0.75
+Priest,Discipline,Mana per 5 sec,2
+Priest,Discipline,Spell Power,1
+Priest,Discipline,Spirit,0.65
+Priest,Shadow,Crit Rating,0.5
+Priest,Shadow,Haste Rating,0.6
+Priest,Shadow,Hit Rating,0.6
+Priest,Shadow,Intellect,0.65
+Priest,Shadow,Shadow Damage,0.95
+Priest,Shadow,Spell Damage,1
+Priest,Shadow,Spell Power,1
+Priest,Shadow,Spirit,0.4
+Druid,Balance,Arcane Damage,0.55
+Druid,Balance,Crit Rating,0.5
+Druid,Balance,Haste Rating,0.6
+Druid,Balance,Hit Rating,0.6
+Druid,Balance,Intellect,0.65
+Druid,Balance,Nature Damage,0.55
+Druid,Balance,Spell Damage,1
+Druid,Balance,Spell Power,1
+Druid,Balance,Spirit,0.15
+Druid,Feral Cat,Agility,1
+Druid,Feral Cat,Attack Power,0.5
+Druid,Feral Cat,Crit Rating,0.6
+Druid,Feral Cat,Expertise Rating,0.5
+Druid,Feral Cat,Haste Rating,0.5
+Druid,Feral Cat,Hit Rating,0.7
+Druid,Feral Cat,Stamina,0.2
+Druid,Feral Cat,Strength,1
+Druid,Feral Bear,Agility,0.65
+Druid,Feral Bear,Armor,0.06
+Druid,Feral Bear,Defense Rating,0.8
+Druid,Feral Bear,Dodge Rating,0.7
+Druid,Feral Bear,Health,0.1
+Druid,Feral Bear,Stamina,1
+Druid,Feral Bear,Strength,0.4
+Druid,Restoration,Crit Rating,0.3
+Druid,Restoration,Haste Rating,0.4
+Druid,Restoration,Healing Power,1
+Druid,Restoration,Intellect,0.75
+Druid,Restoration,Mana per 5 sec,2
+Druid,Restoration,Spell Power,1
+Druid,Restoration,Spirit,0.65
+Hunter,Beast Mastery,Agility,1
+Hunter,Beast Mastery,Attack Power,0.5
+Hunter,Beast Mastery,Crit Rating,0.6
+Hunter,Beast Mastery,Expertise Rating,0.5
+Hunter,Beast Mastery,Haste Rating,0.5
+Hunter,Beast Mastery,Hit Rating,0.7
+Hunter,Beast Mastery,Intellect,0.25
+Hunter,Beast Mastery,Ranged Attack Power,0.5
+Hunter,Beast Mastery,Ranged DPS,4
+Hunter,Beast Mastery,Stamina,0.2
+Hunter,Marksmanship,Agility,1
+Hunter,Marksmanship,Attack Power,0.5
+Hunter,Marksmanship,Crit Rating,0.6
+Hunter,Marksmanship,Expertise Rating,0.5
+Hunter,Marksmanship,Haste Rating,0.5
+Hunter,Marksmanship,Hit Rating,0.7
+Hunter,Marksmanship,Intellect,0.25
+Hunter,Marksmanship,Ranged Attack Power,0.5
+Hunter,Marksmanship,Ranged DPS,4
+Hunter,Marksmanship,Stamina,0.2
+Hunter,Survival,Agility,1
+Hunter,Survival,Attack Power,0.5
+Hunter,Survival,Crit Rating,0.6
+Hunter,Survival,Expertise Rating,0.5
+Hunter,Survival,Haste Rating,0.5
+Hunter,Survival,Hit Rating,0.7
+Hunter,Survival,Intellect,0.25
+Hunter,Survival,Ranged Attack Power,0.5
+Hunter,Survival,Ranged DPS,4
+Hunter,Survival,Stamina,0.2
+Paladin,Holy,Crit Rating,0.3
+Paladin,Holy,Haste Rating,0.4
+Paladin,Holy,Healing Power,1
+Paladin,Holy,Intellect,0.75
+Paladin,Holy,Mana per 5 sec,2
+Paladin,Holy,Spell Power,1
+Paladin,Holy,Spirit,0.65
+Paladin,Protection,Agility,0.65
+Paladin,Protection,Armor,0.06
+Paladin,Protection,Block Rating,0.4
+Paladin,Protection,Block Value,0.35
+Paladin,Protection,Defense Rating,0.8
+Paladin,Protection,Dodge Rating,0.7
+Paladin,Protection,Health,0.1
+Paladin,Protection,Parry Rating,0.6
+Paladin,Protection,Stamina,1
+Paladin,Protection,Strength,0.4
+Paladin,Protection,Weapon DPS,1
+Paladin,Retribution,Agility,0.65
+Paladin,Retribution,Attack Power,0.5
+Paladin,Retribution,Crit Rating,0.6
+Paladin,Retribution,Expertise Rating,0.5
+Paladin,Retribution,Haste Rating,0.5
+Paladin,Retribution,Hit Rating,0.7
+Paladin,Retribution,Intellect,0.3
+Paladin,Retribution,Spell Damage,0.35
+Paladin,Retribution,Spell Power,0.35
+Paladin,Retribution,Stamina,0.2
+Paladin,Retribution,Strength,1
+Paladin,Retribution,Weapon DPS,4
+Rogue,Assassination,Agility,1
+Rogue,Assassination,Attack Power,0.5
+Rogue,Assassination,Crit Rating,0.6
+Rogue,Assassination,Expertise Rating,0.5
+Rogue,Assassination,Haste Rating,0.5
+Rogue,Assassination,Hit Rating,0.7
+Rogue,Assassination,Stamina,0.2
+Rogue,Assassination,Strength,0.5
+Rogue,Assassination,Weapon DPS,4
+Rogue,Combat,Agility,1
+Rogue,Combat,Attack Power,0.5
+Rogue,Combat,Crit Rating,0.6
+Rogue,Combat,Expertise Rating,0.5
+Rogue,Combat,Haste Rating,0.5
+Rogue,Combat,Hit Rating,0.7
+Rogue,Combat,Stamina,0.2
+Rogue,Combat,Strength,0.5
+Rogue,Combat,Weapon DPS,4
+Rogue,Subtlety,Agility,1
+Rogue,Subtlety,Attack Power,0.5
+Rogue,Subtlety,Crit Rating,0.6
+Rogue,Subtlety,Expertise Rating,0.5
+Rogue,Subtlety,Haste Rating,0.5
+Rogue,Subtlety,Hit Rating,0.7
+Rogue,Subtlety,Stamina,0.2
+Rogue,Subtlety,Strength,0.5
+Rogue,Subtlety,Weapon DPS,4
+Shaman,Elemental,Crit Rating,0.5
+Shaman,Elemental,Haste Rating,0.6
+Shaman,Elemental,Hit Rating,0.6
+Shaman,Elemental,Intellect,0.65
+Shaman,Elemental,Nature Damage,0.85
+Shaman,Elemental,Spell Damage,1
+Shaman,Elemental,Spell Power,1
+Shaman,Elemental,Spirit,0.15
+Shaman,Enhancement,Agility,0.65
+Shaman,Enhancement,Attack Power,0.5
+Shaman,Enhancement,Crit Rating,0.6
+Shaman,Enhancement,Expertise Rating,0.5
+Shaman,Enhancement,Haste Rating,0.5
+Shaman,Enhancement,Hit Rating,0.7
+Shaman,Enhancement,Intellect,0.3
+Shaman,Enhancement,Spell Damage,0.35
+Shaman,Enhancement,Spell Power,0.35
+Shaman,Enhancement,Stamina,0.2
+Shaman,Enhancement,Strength,1
+Shaman,Enhancement,Weapon DPS,4
+Shaman,Restoration,Crit Rating,0.3
+Shaman,Restoration,Haste Rating,0.4
+Shaman,Restoration,Healing Power,1
+Shaman,Restoration,Intellect,0.75
+Shaman,Restoration,Mana per 5 sec,2
+Shaman,Restoration,Spell Power,1
+Shaman,Restoration,Spirit,0.65
+Warlock,Affliction,Crit Rating,0.5
+Warlock,Affliction,Fire Damage,0.25
+Warlock,Affliction,Haste Rating,0.6
+Warlock,Affliction,Hit Rating,0.6
+Warlock,Affliction,Intellect,0.65
+Warlock,Affliction,Shadow Damage,0.8
+Warlock,Affliction,Spell Damage,1
+Warlock,Affliction,Spell Power,1
+Warlock,Affliction,Spirit,0.15
+Warlock,Demonology,Crit Rating,0.5
+Warlock,Demonology,Fire Damage,0.25
+Warlock,Demonology,Haste Rating,0.6
+Warlock,Demonology,Hit Rating,0.6
+Warlock,Demonology,Intellect,0.65
+Warlock,Demonology,Shadow Damage,0.8
+Warlock,Demonology,Spell Damage,1
+Warlock,Demonology,Spell Power,1
+Warlock,Demonology,Spirit,0.15
+Warlock,Destruction,Crit Rating,0.5
+Warlock,Destruction,Fire Damage,0.65
+Warlock,Destruction,Haste Rating,0.6
+Warlock,Destruction,Hit Rating,0.6
+Warlock,Destruction,Intellect,0.65
+Warlock,Destruction,Shadow Damage,0.45
+Warlock,Destruction,Spell Damage,1
+Warlock,Destruction,Spell Power,1
+Warlock,Destruction,Spirit,0.15
+Warrior,Arms,Agility,0.65
+Warrior,Arms,Attack Power,0.5
+Warrior,Arms,Crit Rating,0.6
+Warrior,Arms,Expertise Rating,0.5
+Warrior,Arms,Haste Rating,0.5
+Warrior,Arms,Hit Rating,0.7
+Warrior,Arms,Stamina,0.2
+Warrior,Arms,Strength,1
+Warrior,Arms,Weapon DPS,4
+Warrior,Fury,Agility,0.65
+Warrior,Fury,Attack Power,0.5
+Warrior,Fury,Crit Rating,0.6
+Warrior,Fury,Expertise Rating,0.5
+Warrior,Fury,Haste Rating,0.5
+Warrior,Fury,Hit Rating,0.7
+Warrior,Fury,Stamina,0.2
+Warrior,Fury,Strength,1
+Warrior,Fury,Weapon DPS,4
+Warrior,Protection,Agility,0.65
+Warrior,Protection,Armor,0.06
+Warrior,Protection,Block Rating,0.4
+Warrior,Protection,Block Value,0.35
+Warrior,Protection,Defense Rating,0.8
+Warrior,Protection,Dodge Rating,0.7
+Warrior,Protection,Health,0.1
+Warrior,Protection,Parry Rating,0.6
+Warrior,Protection,Stamina,1
+Warrior,Protection,Strength,0.4
+Warrior,Protection,Weapon DPS,1
