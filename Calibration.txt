@@ -1,0 +1,23 @@
+Arcane Ledger 0.16.0 beta | Experimental talent adjustments
+
+Enable with /alc calibration on. Use /alc talents to confirm learned ranks and /alc calibration to check the actual changes. The T marker indicates an adjusted preset. Manual overrides win. /alc levels reports saved level brackets without projecting current ranks onto other levels.
+
+Only the player's class is eligible. English and Spanish talent names are recognized. Missing ranks or unknown names have no effect. The selected scoring role determines how cross-tree talents are valued. Active L60 raid presets skip these adjustments to avoid counting a talent twice.
+
+Supported marginal effects on preset weights
+Priest | Mental Strength adds 2% Intellect per rank. Spiritual Guidance adds 5% of the Healing Power weight to Spirit per rank for healing profiles. Shadow uses 1/3/5/6/8% of Spell Damage. The estimates use the full conversion.
+Mage | Arcane Mind adds 2% Intellect per rank. Spell-specific critical damage is excluded.
+Hunter | Lightning Reflexes adds 3% Agility per rank.
+Paladin | Divine Strength and Divine Intellect add 2% per rank to their respective stats.
+Druid | Heart of the Wild adds 2% Intellect per rank. Cat assumes Cat Form for 2% Strength per rank. Bear assumes Bear Form for 4% Stamina per rank.
+Shaman | Mental Dexterity adds 33/66/100% of the Attack Power weight to Intellect.
+Rogue, Warrior and Warlock retain existing weights. These rules model selected direct stat effects. They do not measure DPS, healing throughput or survivability.
+
+Reference pages reviewed 21 December 2026
+https://forever-codex.com/classes/priest/
+https://forever-codex.com/classes/mage/
+https://forever-codex.com/classes/hunter/
+https://forever-codex.com/classes/paladin/
+https://forever-codex.com/classes/druid/
+https://forever-codex.com/classes/shaman/
+Some older builds report different values. Check your client before relying on the adjustments.
